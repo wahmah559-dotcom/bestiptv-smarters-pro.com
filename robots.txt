@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bestiptv-smarters-pro.com/sitemap.xml
